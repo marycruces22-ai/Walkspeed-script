@@ -1,0 +1,8 @@
+local function setWalkSpeed(speed)
+    if Humanoid then
+        Humanoid.WalkSpeed = speed
+        print("WalkSpeed adjusted to: " .. Humanoid.WalkSpeed)
+    else
+        warn("Humanoid not found in character!")
+    end
+end
